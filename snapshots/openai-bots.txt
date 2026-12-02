@@ -114,23 +114,14 @@ DocsOverview
 
 ###  Legacy APIs 
 
-  * Agent Builder
-    * [ Overview ](/api/docs/guides/agent-builder)
-    * [ Migration guide ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
-    * [ Node reference ](/api/docs/guides/node-reference)
-    * [ Safety in building agents ](/api/docs/guides/agent-builder-safety)
-  * Evals
-    * [ Getting started ](/api/docs/guides/evaluation-getting-started)
-    * [ Working with evals ](/api/docs/guides/evals)
-    * [ Prompt optimizer ](/api/docs/guides/prompt-optimizer)
-    * [ External models ](/api/docs/guides/external-models)
-    * [ Graders ](/api/docs/guides/graders)
+  * [ Migrate from Agent Builder ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
+  * [ Migrate from Evals ](/api/docs/guides/evals)
   * Fine-tuning
     * [ Optimization cycle ](/api/docs/guides/model-optimization)
     * [ Supervised fine-tuning ](/api/docs/guides/supervised-fine-tuning)
     * [ Vision fine-tuning ](/api/docs/guides/vision-fine-tuning)
-    * [ Direct preference optimization ](/api/docs/guides/direct-preference-optimization)
     * [ Best practices ](/api/docs/guides/fine-tuning-best-practices)
+    * [ Graders ](/api/docs/guides/graders)
   * Assistants API
     * [ Migration guide ](/api/docs/assistants/migration)
 
@@ -258,10 +249,10 @@ DocsOverview
 ###  ChatKit 
 
   * [ Overview ](/api/docs/guides/chatkit)
+  * [ Server setup ](/api/docs/guides/custom-chatkit)
   * [ Customize ](/api/docs/guides/chatkit-themes)
   * [ Widgets ](/api/docs/guides/chatkit-widgets)
   * [ Actions ](/api/docs/guides/chatkit-actions)
-  * [ Advanced integrations ](/api/docs/guides/custom-chatkit)
 
 
 
@@ -518,6 +509,7 @@ DocsOverview
   * [ UI guidelines ](/plugins/concepts/ui-guidelines)
   * [ Optimize Metadata ](/plugins/guides/optimize-metadata)
   * [ Submit a Claude Code plugin ](/plugins/guides/submit-claude-plugin)
+  * [ Widget origin migration ](/plugins/guides/widget-origin-migration)
   * [ Security & Privacy ](/plugins/guides/security-privacy)
   * [ Troubleshooting ](/plugins/deploy/troubleshooting)
 
@@ -1294,23 +1286,14 @@ Ask AI
 
 ### Legacy APIs
 
-  * Agent Builder
-    * [ Overview  ](/api/docs/guides/agent-builder)
-    * [ Migration guide  ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
-    * [ Node reference  ](/api/docs/guides/node-reference)
-    * [ Safety in building agents  ](/api/docs/guides/agent-builder-safety)
-  * Evals
-    * [ Getting started  ](/api/docs/guides/evaluation-getting-started)
-    * [ Working with evals  ](/api/docs/guides/evals)
-    * [ Prompt optimizer  ](/api/docs/guides/prompt-optimizer)
-    * [ External models  ](/api/docs/guides/external-models)
-    * [ Graders  ](/api/docs/guides/graders)
+  * [ Migrate from Agent Builder  ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
+  * [ Migrate from Evals  ](/api/docs/guides/evals)
   * Fine-tuning
     * [ Optimization cycle  ](/api/docs/guides/model-optimization)
     * [ Supervised fine-tuning  ](/api/docs/guides/supervised-fine-tuning)
     * [ Vision fine-tuning  ](/api/docs/guides/vision-fine-tuning)
-    * [ Direct preference optimization  ](/api/docs/guides/direct-preference-optimization)
     * [ Best practices  ](/api/docs/guides/fine-tuning-best-practices)
+    * [ Graders  ](/api/docs/guides/graders)
   * Assistants API
     * [ Migration guide  ](/api/docs/assistants/migration)
 

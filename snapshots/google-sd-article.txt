@@ -227,12 +227,12 @@ Sign in
     * [Our principles for ranking results](/search/docs/ranking/principles-for-ranking-results)
     * How ranking systems and updates work
 
-      * [A guide to Google Search ranking systems](/search/docs/appearance/ranking-systems-guide)
+      * [A guide to Google Search ranking systems](/search/docs/ranking/ranking-systems-guide)
       * [How Search ranking works](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/)
       * [List of confirmed ranking updates](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)
-      * [Core updates](/search/docs/appearance/core-updates)
-      * [Spam updates](/search/docs/appearance/spam-updates)
-      * [Reviews system](/search/docs/appearance/reviews-system)
+      * [Core updates](/search/docs/ranking/core-updates)
+      * [Spam updates](/search/docs/ranking/spam-updates)
+      * [Reviews system](/search/docs/ranking/reviews-system)
 
     * [Stay informed on ranking updates](/search/docs/ranking/stay-informed)
     * [Submit feedback about ranking changes](/search/docs/ranking/submit-feedback)
@@ -243,6 +243,7 @@ Sign in
     * [AI features](/search/docs/appearance/ai-features)
     * [Byline dates](/search/docs/appearance/publication-dates)
     * [Favicons](/search/docs/appearance/favicon-in-search)
+    * [Favorites](/search/docs/appearance/favorites)
     * [Featured snippets](/search/docs/appearance/featured-snippets)
     * [Flexible Sampling](/search/docs/appearance/flexible-sampling)
     * [Google Discover](/search/docs/appearance/google-discover)
@@ -258,18 +259,6 @@ Sign in
       * [Understanding page experience](/search/docs/appearance/page-experience)
       * [Core Web Vitals](/search/docs/appearance/core-web-vitals)
       * [Interstitials and dialogs](/search/docs/appearance/avoid-intrusive-interstitials)
-
-    * [Preferred sources](/search/docs/appearance/preferred-sources)
-    * Ranking systems
-
-      * [A guide to Google Search ranking systems](/search/docs/appearance/ranking-systems-guide)
-      * [Reviews system](/search/docs/appearance/reviews-system)
-
-    * Ranking updates
-
-      * [List of ranking updates](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)
-      * [Core updates](/search/docs/appearance/core-updates)
-      * [Spam updates](/search/docs/appearance/spam-updates)
 
     * Regional differences in Search experience
 
