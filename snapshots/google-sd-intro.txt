@@ -240,7 +240,6 @@ Sign in
   * Search appearance
 
     * [Overview](/search/docs/appearance)
-    * [AI features](/search/docs/appearance/ai-features)
     * [Byline dates](/search/docs/appearance/publication-dates)
     * [Favicons](/search/docs/appearance/favicon-in-search)
     * [Favorites](/search/docs/appearance/favorites)

@@ -443,6 +443,7 @@ DocsOverview
 
 ###  Operations 
 
+  * [ Health alerts ](/api/docs/guides/health-alerts)
   * [ Rate limits ](/api/docs/guides/rate-limits)
   * [ Spend limits ](/api/docs/guides/spend-limits)
   * [ Admin APIs ](/api/docs/guides/admin-apis)
