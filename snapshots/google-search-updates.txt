@@ -175,6 +175,30 @@ To get the latest Search Central documentation updates delivered to you, add the
 
 ## December 2026
 
+December 4
+    
+
+### Added button label options and a new button attribute to the favorites documentation
+
+**What** : Added a section to the [favorites documentation](/search/docs/appearance/favorites#button-label) about customizing the "Add to favorites" button label with the `data-label` attribute (`default`, `source`, or `creator`), and updated the JavaScript button examples to use the new `google-favorites-btn` attribute. 
+
+**Why** : You can now choose a button label that better describes whether readers are adding a publication or a creator to their favorites. If you already use the `google-add-preferred-source-btn` attribute, your button continues to work and you don't need to change your code. 
+
+### Bringing the aggregator and supplier features to AI Mode and AI Overviews
+
+**What** : Updated the [aggregator feature](/search/docs/appearance/aggregator-feature) and [supplier feature](/search/docs/appearance/supplier-feature) documentation to reflect that these features can also appear in AI Mode and AI Overviews. 
+
+**Why** : The aggregator and supplier features are now available in AI Mode and AI Overviews. 
+
+December 3
+    
+
+### Bringing the ecosystem carousel to AI Mode
+
+**What** : Updated the [ecosystem carousel](/search/docs/appearance/ecosystem-carousel) documentation to reflect that this feature can also appear in AI Mode. 
+
+**Why** : The ecosystem carousel is now available in AI Mode. 
+
 December 2
     
 
@@ -186,7 +210,7 @@ December 2
 
 ### Expanded the aggregator and supplier units to include South Africa
 
-**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-unit) and [supplier unit](/search/docs/appearance/supplier-unit) documentation to reflect that these features are now available to users in South Africa. 
+**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-feature) and [supplier unit](/search/docs/appearance/supplier-feature) documentation to reflect that these features are now available to users in South Africa. 
 
 **Why** : These features are now available in South Africa. 
 
@@ -286,7 +310,7 @@ November 9
 
 ### Added "things to do" query support to the aggregator and supplier units
 
-**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-unit) and [supplier unit](/search/docs/appearance/supplier-unit) documentation to include support for "things to do" queries. 
+**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-feature) and [supplier unit](/search/docs/appearance/supplier-feature) documentation to include support for "things to do" queries. 
 
 **Why** : The aggregator unit and supplier unit now support "things to do" queries. 
 
@@ -362,7 +386,7 @@ September 18
 
 ### Added local business query support to the aggregator and supplier units
 
-**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-unit) and [supplier unit](/search/docs/appearance/supplier-unit) documentation to include support for local business queries. 
+**What** : Updated the [aggregator unit](/search/docs/appearance/aggregator-feature) and [supplier unit](/search/docs/appearance/supplier-feature) documentation to include support for local business queries. 
 
 **Why** : The aggregator unit and supplier unit now support local business queries. 
 
@@ -380,7 +404,7 @@ September 8
 
 ### Added documentation about regional differences in Search experience
 
-**What** : Added documentation about [regional differences in Search experience](/search/docs/appearance/aggregator-features), which includes information about search experiences available in certain countries, such as aggregator units, supplier units, and carousels. 
+**What** : Added documentation about [regional differences in Search experience](/search/docs/appearance/overview-regional-differences), which includes information about search experiences available in certain countries, such as aggregator units, supplier units, and carousels. 
 
 **Why** : To help publishers, businesses, and aggregators learn about the different regional search features available and understand the eligibility criteria and how to participate. 
 
@@ -2612,9 +2636,9 @@ Send feedback
 
 Except as otherwise noted, the content of this page is licensed under the [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/), and code samples are licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). For details, see the [Google Developers Site Policies](https://developers.google.com/site-policies). Java is a registered trademark of Oracle and/or its affiliates.
 
-Last updated 2026-12-02 UTC.
+Last updated 2026-12-04 UTC.
 
-Need to tell us more?  [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-02 UTC."],[],["Core updates include enhancements to structured data, with new properties like `priceType` and `validForMemberTier`, alongside support for 3D models and organization-level return policies. Documentation was added for faceted navigation URLs, robots.txt error handling, and cache control headers. New crawlers (`Google-CloudVertexBot`, `GoogleOther-Image`, `GoogleOther-Video`) were introduced, and core update documentation was restructured. Policies were added for expired domain, scaled content, and site reputation abuse. A lot of information was also removed or updated.\n"]] 
+Need to tell us more?  [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-04 UTC."],[],["Core updates include enhancements to structured data, with new properties like `priceType` and `validForMemberTier`, alongside support for 3D models and organization-level return policies. Documentation was added for faceted navigation URLs, robots.txt error handling, and cache control headers. New crawlers (`Google-CloudVertexBot`, `GoogleOther-Image`, `GoogleOther-Video`) were introduced, and core update documentation was restructured. Policies were added for expired domain, scaled content, and site reputation abuse. A lot of information was also removed or updated.\n"]] 
 
   * [ LinkedIn  ](https://www.linkedin.com/showcase/googlesearchcentral/)
 

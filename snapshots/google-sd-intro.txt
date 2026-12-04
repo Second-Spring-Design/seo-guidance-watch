@@ -261,9 +261,9 @@ Sign in
 
     * Regional differences in Search experience
 
-      * [Overview](/search/docs/appearance/aggregator-features)
-      * [Aggregator unit](/search/docs/appearance/aggregator-unit)
-      * [Supplier unit](/search/docs/appearance/supplier-unit)
+      * [Overview](/search/docs/appearance/overview-regional-differences)
+      * [Aggregator feature](/search/docs/appearance/aggregator-feature)
+      * [Supplier feature](/search/docs/appearance/supplier-feature)
       * [Ecosystem carousel](/search/docs/appearance/ecosystem-carousel)
       * [Job sites features](/search/docs/appearance/job-sites)
       * [Places sites features](/search/docs/appearance/places-sites)
@@ -292,15 +292,15 @@ Sign in
         * [Discussion forum](/search/docs/appearance/structured-data/discussion-forum)
         * [Education Q&A](/search/docs/appearance/structured-data/education-qa)
         * [Employer aggregate rating](/search/docs/appearance/structured-data/employer-rating)
-        * [Fact check](/search/docs/appearance/structured-data/factcheck)
         * [Event](/search/docs/appearance/structured-data/event)
+        * [Fact check](/search/docs/appearance/structured-data/factcheck)
         * [Image metadata](/search/docs/appearance/structured-data/image-license-metadata)
         * [Job posting](/search/docs/appearance/structured-data/job-posting)
         * [Local business](/search/docs/appearance/structured-data/local-business)
         * [Math solver](/search/docs/appearance/structured-data/math-solvers)
         * [Movie carousel](/search/docs/appearance/structured-data/movie)
         * [Organization](/search/docs/appearance/structured-data/organization)
-        * Shopping
+        * Product
 
           * [Overview](/search/docs/appearance/structured-data/product)
           * [Product snippet](/search/docs/appearance/structured-data/product-snippet)
