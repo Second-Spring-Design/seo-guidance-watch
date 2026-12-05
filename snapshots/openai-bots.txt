@@ -32,7 +32,7 @@ ThemeTheme
 
 [ Resources  ](/learn)
 
-[ Showcase  Demo apps to get inspired  ](/showcase)[ Blog  Learnings and experiences from developers  ](/blog)[ Cookbook  Notebook examples for building with OpenAI models  ](/cookbook)[ Learn  Docs, videos, and demo apps for building with OpenAI  ](/learn)[ Community  Programs, meetups, and support for builders  ](/community)
+[ Showcase  Demo apps to get inspired  ](/showcase)[ Blog  Learnings and experiences from developers  ](/blog)[ Cookbook  Notebook examples for building with OpenAI models  ](/cookbook)[ API playground  Try the APIs and explore the code behind each example  ](/resources/playground)[ Learn  Docs, videos, and demo apps for building with OpenAI  ](/learn)[ Community  Programs, meetups, and support for builders  ](/community)
 
 [ Overview  ](/api/docs)[ Models  ](/api/docs/models)[ Agents  ](/api/docs/guides/agents)[ Tools  ](/api/docs/guides/tools)[ Audio & voice  ](/api/docs/guides/audio)[ Production  ](/api/docs/guides/production-best-practices)[ Training  ](/api/training)[ API reference  ](/api/reference/overview)
 
@@ -203,6 +203,7 @@ DocsOverview
   * Sessions
     * [ Run and continue sessions ](/api/docs/guides/agents-api/sessions)
     * [ Events and items ](/api/docs/guides/agents-api/sessions/events)
+    * [ Memory and history ](/api/docs/guides/agents-api/sessions/memory-and-history)
     * [ Manage sessions ](/api/docs/guides/agents-api/sessions/manage)
     * [ Scheduled automations ](/api/docs/guides/agents-api/sessions/automations)
     * [ Automatic review ](/api/docs/guides/agents-api/sessions/approvals)
@@ -462,7 +463,7 @@ DocsOverview
 
 
 
-[ Overview ](/chatgpt) Plugins  Sign in with ChatGPT  Commerce [ Agent Access ](/commerce/agent-access) Ads  Workspace Agents [ ChatGPT + Codex user docs  ](https://learn.chatgpt.com/docs)[ Use cases  ](https://learn.chatgpt.com/use-cases)
+[ Overview ](/chatgpt) Plugins  Sign in with ChatGPT  Commerce [ Agent Access ](/commerce/agent-access)[ Ads ](/ads) Workspace Agents [ ChatGPT + Codex user docs  ](https://learn.chatgpt.com/docs)[ Use cases  ](https://learn.chatgpt.com/use-cases)
 
 DocsOverview
 
@@ -611,9 +612,11 @@ DocsOverview
   * [ Bidding & Budgets ](/ads/bidding-and-budgets)
   * [ Targeting ](/ads/campaign-targeting)
   * [ Product Feeds ](/ads/product-feeds)
+  * [ Upload creative assets ](/ads/creative-assets)
   * [ Hotel Feeds (limited beta) ](/ads/hotel-feeds)
   * [ Conversion Tracking ](/ads/conversion-tracking)
   * [ Reporting ](/ads/reporting)
+  * [ Insights queries ](/ads/api-reference/insights)
   * [ Troubleshooting ](/ads/troubleshooting)
   * [ Account Management ](/ads/account-management)
 
@@ -621,15 +624,8 @@ DocsOverview
 
 ###  API Reference 
 
+  * [ Introduction ](/ads/reference/overview)
   * [ Authentication ](/ads/api-reference/authentication)
-  * [ Ad Account ](/ads/api-reference/ad-account)
-  * [ Audit Logs ](/ads/api-reference/audit-logs)
-  * [ Campaigns ](/ads/api-reference/campaigns)
-  * [ Ad Groups ](/ads/api-reference/ad-groups)
-  * [ Ads ](/ads/api-reference/ads)
-  * [ Insights ](/ads/api-reference/insights)
-  * [ Files ](/ads/api-reference/files)
-  * [ Conversion Setup ](/ads/api-reference/conversion-setup)
 
 
 
@@ -1129,7 +1125,7 @@ DocsOverview
 
 
 
-[ Showcase ](/showcase) Blog  Cookbook  Learn  Community 
+[ Showcase ](/showcase) Blog  Cookbook [ API playground ](/resources/playground) Learn  Community 
 
 DocsShowcase
 
