@@ -991,6 +991,7 @@ DocsOverview
 
 ###  Advanced deployment 
 
+  * [ Overview ](/codex/enterprise/self-managed-overview)
   * [ Amazon Bedrock ](/codex/amazon-bedrock)
   * [ Google Cloud ](/codex/enterprise/connect-to-vertex-ai)
   * [ GovCloud deployment ](/codex/enterprise/govcloud-configuration)
