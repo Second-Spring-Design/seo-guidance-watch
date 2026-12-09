@@ -849,6 +849,7 @@ DocsOverview
   * [ Modes ](/codex/environments/modes)
   * [ Local environments ](/codex/environments/local-environment)
   * [ Git worktrees ](/codex/environments/git-worktrees)
+  * [ Dev box ](/codex/environments/dev-box)
 
 
 

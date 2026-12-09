@@ -175,6 +175,15 @@ To get the latest Search Central documentation updates delivered to you, add the
 
 ## December 2026
 
+December 9
+    
+
+### Updated guidance on allowing Googlebot to fetch explicit video files
+
+**What** : Updated the [allow Google to fetch your video content files](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch) section of our documentation for sites with explicit content to clarify that sites hosting a significant amount of explicit video content without crawlable video files may experience demotion across all explicit pages (including non-video pages) in both web and video search results. 
+
+**Why** : To accurately reflect that failing to allow Googlebot to fetch explicit video files can affect ranking across Google Search, not only in Video mode, so site owners hosting explicit videos know to make their video files crawlable. 
+
 December 7
     
 
@@ -1007,9 +1016,9 @@ June 4
 
 ### Revamping our SafeSearch documentation
 
-**What** : Revamped our [documentation for sites with explicit content](/search/docs/specialty/explicit/guidelines) to make sure our guidance is up-to-date with Google Search policies and algorithmic protections. Among other updates, we introduced best practices for [moderating content and eliminating CSAM and non-consensual content](/search/docs/specialty/explicit/guidelines#prevent-user-generated-harmful-content), expanded documentation for [sharing video bytes](/search/docs/specialty/explicit/guidelines#allow-googlebot-to-crawl), and added more guidance on [what to do if your site is incorrectly flagged as explicit](/search/docs/specialty/explicit/troubleshooting). 
+**What** : Revamped our [documentation for sites with explicit content](/search/docs/specialty/explicit/guidelines) to make sure our guidance is up-to-date with Google Search policies and algorithmic protections. Among other updates, we introduced best practices for [moderating content and eliminating CSAM and non-consensual content](/search/docs/specialty/explicit/guidelines#prevent-user-generated-harmful-content), expanded documentation for [sharing video bytes](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch), and added more guidance on [what to do if your site is incorrectly flagged as explicit](/search/docs/specialty/explicit/troubleshooting). 
 
-**Why** : To better help site owners reach their target audience while respecting user preferences around explicit content and minimizing access to violative explicit content. Also, the troubleshooting section has been separated for more clarity. Finally, Google Search is updating the ranking algorithms to more strongly affect the sites that host explicit videos but don't [allow Googlebot to fetch those video files](/search/docs/specialty/explicit/guidelines#allow-googlebot-to-crawl) (these sites may experience a significant drop in ranking, especially in Video mode). 
+**Why** : To better help site owners reach their target audience while respecting user preferences around explicit content and minimizing access to violative explicit content. Also, the troubleshooting section has been separated for more clarity. Finally, Google Search is updating the ranking algorithms to more strongly affect the sites that host explicit videos but don't [allow Googlebot to fetch those video files](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch) (these sites may experience a significant drop in ranking, especially in Video mode). 
 
 ### May 2025
 
@@ -2645,9 +2654,9 @@ Send feedback
 
 Except as otherwise noted, the content of this page is licensed under the [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/), and code samples are licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). For details, see the [Google Developers Site Policies](https://developers.google.com/site-policies). Java is a registered trademark of Oracle and/or its affiliates.
 
-Last updated 2026-12-07 UTC.
+Last updated 2026-12-09 UTC.
 
-Need to tell us more?  [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-07 UTC."],[],["Core updates include enhancements to structured data, with new properties like `priceType` and `validForMemberTier`, alongside support for 3D models and organization-level return policies. Documentation was added for faceted navigation URLs, robots.txt error handling, and cache control headers. New crawlers (`Google-CloudVertexBot`, `GoogleOther-Image`, `GoogleOther-Video`) were introduced, and core update documentation was restructured. Policies were added for expired domain, scaled content, and site reputation abuse. A lot of information was also removed or updated.\n"]] 
+Need to tell us more?  [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-09 UTC."],[],["Core updates include enhancements to structured data, with new properties like `priceType` and `validForMemberTier`, alongside support for 3D models and organization-level return policies. Documentation was added for faceted navigation URLs, robots.txt error handling, and cache control headers. New crawlers (`Google-CloudVertexBot`, `GoogleOther-Image`, `GoogleOther-Video`) were introduced, and core update documentation was restructured. Policies were added for expired domain, scaled content, and site reputation abuse. A lot of information was also removed or updated.\n"]] 
 
   * [ LinkedIn  ](https://www.linkedin.com/showcase/googlesearchcentral/)
 
