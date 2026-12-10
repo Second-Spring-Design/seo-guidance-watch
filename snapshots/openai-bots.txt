@@ -460,6 +460,8 @@ DocsOverview
 
   * [ Agents API ](/api/training/agents-api)
   * [ GPT-Live ](/api/training/gpt-live)
+  * [ Decisions API ](/api/training/decisions-api)
+  * [ Security and Guardrails ](/api/training/security-and-guardrails)
 
 
 

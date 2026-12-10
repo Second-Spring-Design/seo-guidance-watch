@@ -6,6 +6,83 @@
     <description>This is a place devoted to giving you deeper insight into the news, trends, people and technology behind Bing.</description>
     <language>en-US</language>
     <item>
+      <guid isPermaLink="false">urn:bingblogs:post:3611</guid>
+      <link>https://blogs.bing.com/webiq/2026/12/web-iq-commerce-ground-your-ai-shopping-agents-in-richer-structured-product-data/</link>
+      <author>Bing Team</author>
+      <category>Web IQ</category>
+      <title>Web IQ Commerce: Great AI shopping. Yours to build.</title>
+      <description>&lt;p class=&quot;MsoNormal&quot;&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;Ground your AI shopping agents in richer, structured product data.&lt;/span&gt;&lt;/p&gt;</description>
+      
+      <content><![CDATA[<p><video src="https://blogs.bing.com/api/media/assets/uploads/video-verified-a8848b5380c3a84096eae9c90b53a55f288b4c49cb737cc9a1c59ccc86c4aa1f-webiq-commerce-v20-4k60-superapp-music.mp4" controls="" style="height:auto;max-width:100%;border-radius:8px"></video></p>
+<h3 class="l-h3"><span style="white-space: pre-wrap;">Consumers are ready for AI shopping. Are your shopping experiences keeping up?</span></h3>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">AI shopping is here, and agentic commerce is coming faster than most anticipated. We found that 76% of US shoppers plan to use AI chat to plan holiday shopping.</span><sup style="white-space: pre-wrap;"><span class="l-sup">1</span></sup></p>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">Are your shopping agents ready? Many AI shopping experiences are relying on web page scraping or general web search APIs alone, but Adobe found that US retail product pages score an average of just 66% on AI readability.</span><sup style="white-space: pre-wrap;"><span class="l-sup">2 </span></sup><span style="white-space: pre-wrap;">This results in shopping experiences that can be slow, mismatched to product queries, and missing the accurate prices, availability, and details that shoppers need to confidently decide.</span></p>
+<h3 class="l-h3"><span style="white-space: pre-wrap;">Introducing Web IQ Commerce</span></h3>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">That’s why, at Microsoft Ignite 2026, we announced the private preview of Web IQ Commerce. It’s a commerce grounding API and shopping intelligence solution designed to improve the quality of AI shopping experiences, delivering 57% more product matches per query and 22% more items with images and pricing that match all elements of a query (see charts below).</span></p>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">Web IQ Commerce gives AI agents and applications richer, higher-quality structured product and offer data they can reason over directly, rather than relying on web pages alone.</span></p>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">In three APIs, Web IQ Commerce combines the breadth and depth of Microsoft’s commerce ecosystem with structure, ranking, and retrieval uniquely built for AI systems.</span></p>
+<ul class="l-ul">
+<li value="1" class="MsoNormal" style="--listitem-marker-color: windowtext; --listitem-marker-white-space: pre-wrap;"><b><strong class="l-bold" style="color: windowtext; white-space: pre-wrap;">Search API: </strong></b><span style="color: windowtext; white-space: pre-wrap;">Turns a shopping request into ranked products, with catalog-based price, availability, merchant and link</span></li>
+<li value="2" class="MsoNormal" style="--listitem-marker-white-space: pre-wrap;"><b><strong class="l-bold" style="white-space: pre-wrap;">Offers API: </strong></b><span style="white-space: pre-wrap;">Shows every eligible buying option for that item across merchants, with price, shipping, and availability</span></li>
+<li value="3" class="MsoNormal" style="--listitem-marker-white-space: pre-wrap;"><b><strong class="l-bold" style="white-space: pre-wrap;">Product Details API: </strong></b><span style="white-space: pre-wrap;">Gives decision-ready product facts (specifications, images, average rating where available), each with its source</span></li>
+</ul>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">These shopping-dedicated APIs are part of the larger </span><a href="https://www.microsoft.com/en-us/webiq?msockid=374618cc5f7a6ced1de20f7e5e8e6dcd" class="l-link"><span style="white-space: pre-wrap;">Web IQ</span></a><span style="white-space: pre-wrap;"> AI intelligence solution, which gives agents and AI applications up-to-date, comprehensive knowledge about what is changing in the world across web pages, news, images, video, and more.</span></p>
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%; table-layout:fixed; border-collapse:collapse; border:none;">
+<colgroup>
+<col style="width:50%;">
+<col style="width:50%;"></colgroup>
+<tbody>
+<tr>
+<td style="border:none; padding:0 8px 8px 0; vertical-align:top; text-align:start;">
+<p class="MsoNormal" style="text-align:start;"><i><em class="l-italic" style="white-space:pre-wrap;">Illustrative app without Web IQ Commerce</em></i></p>
+</td>
+<td style="border:none; padding:0 0 8px 8px; vertical-align:top; text-align:start;">
+<p class="MsoNormal" style="text-align:start;"><i><em class="l-italic" style="white-space:pre-wrap;">Illustrative app with Web IQ Commerce</em></i></p>
+</td>
+</tr>
+<tr>
+<td style="border:none; padding:0 8px 0 0; vertical-align:top; text-align:start;">
+<p style="text-align:start;"><video src="https://blogs.bing.com/api/media/assets/uploads/video-verified-3c830293ea8d072393977e394690987dad4f07320a8cc3beb734db8a4aab4bd6-BEFORE_WebIQ_Commerce_Demo_Tailspin_9x16_matched.mp4" controls="" style="display:block; width:100%; height:auto; border-radius:8px; filter:brightness(1.02);"></video></p>
+</td>
+<td style="border:none; padding:0 0 0 8px; vertical-align:top; text-align:start;">
+<p style="text-align:start;"><video src="https://blogs.bing.com/api/media/assets/uploads/video-verified-dcd2b8aa3ff04a5c86df577a8c13129965c0bd9562a3f610270deb1a8dcbc381-AFTER-coffee-WIQC-demo-Review-Stars.mp4" controls="" style="display:block; width:100%; height:auto; border-radius:8px;"></video></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3 class="l-h3"><span style="white-space: pre-wrap;">Web IQ Commerce leads in breadth and quality compared to other grounding solutions</span></h3>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">Breadth and quality translate into better shopping experiences. Forty billion offers help your AI shopping experiences match customer queries and prompts across merchants of all sizes and product categories. Rich product listings provide images to enhance your user experience, average review ratings to inform rankings, features to highlight product benefits, and cross-merchant pricing data to help shoppers compare options.</span></p>
+<h4><span style="white-space: pre-wrap;">Breadth</span></h4>
+<p><span style="line-height: 115%; font-family: Aptos, sans-serif; white-space: pre-wrap;">In head-to-head testing of the same 500 product category queries, Web IQ Commerce returned 57% more matching products, fulfilling all the sample prompt criteria.</span></p>
+<p><img decoding="async" src="https://blogs.bing.com/api/media/assets/uploads/2026/12/481e5a18-8e81-4775-91e1-5ee5de1ac0d2-Picture5.png" alt="" style="height:auto;max-width:100%;border-radius:8px"></p>
+<p class="MsoNormal"><i><em class="l-italic" style="font-size: 12px; white-space: pre-wrap;">Source: Microsoft internal assessment, Nov. 2026. Results assessed across the same 500 representative category describing a product type, budget, and required features. Products counted only when the evidence supported every requirement, price, variant, and direct purchase link; duplicate listings were merged. Vetting was performed by an AI judge that assesses image quality and accuracy by product and pricing and attribute accuracy. Outcomes represent demand-partner opt-in across sellers. Web IQ Commerce tested with other Web IQ APIs&nbsp;versus Brave, Exa, Parallel, and SerpAPI.</em></i></p>
+<h4><span style="white-space: pre-wrap;">Quality</span></h4>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">Discovery is only half the challenge. Web IQ Commerce delivers the product attributes that shoppers need to see before they buy: images and details, average ratings, and attributes that matter most for each category, like sizes for shoes or finishes for appliances. In a test of 500 product-specific queries, Web IQ with commerce grounding again outperformed the other services tested, with 22% more products matching all product features requested in a shopper query, plus image and price, than the next-highest service.</span></p>
+<p><img decoding="async" src="https://blogs.bing.com/api/media/assets/uploads/2026/12/a1548305-ceb4-4892-b0bf-ac078b021d9d-Picture6.png" alt="" style="height:auto;max-width:100%;border-radius:8px"></p>
+<p class="MsoNormal"><i><em class="l-italic" style="font-size: 12px; white-space: pre-wrap;">Source: Microsoft internal assessment, Nov. 2026. Results assessed across 500 exact-product queries requesting an image, price, and three product-specific details such as dimensions, material, or capacity. Each field was independently checked against the retrieved evidence; a complete card required all five fields to be correct and supported. Outcomes represent demand-partner opt-in across sellers. Web IQ Commerce tested with other Web IQ API&nbsp;versus Brave, Exa, Parallel, and SerpAPI.</em></i></p>
+<h3 class="l-h3"><span style="white-space: pre-wrap;">Ground AI shopping and streamline catalog management</span></h3>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">As AI-powered and agentic experiences grow, so do the ways businesses need high-quality, ready-to-use product data. You might be:</span></p>
+<ul class="l-ul">
+<li value="1" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Enriching an AI chat experience with near real-time product recommendations across categories.</span></li>
+<li value="2" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Launching a shopping app that needs complete listings, images, product features, and the best prices across merchants.</span></li>
+<li value="3" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Enriching product data during seller onboarding.</span></li>
+<li value="4" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Improving product recommendations for AI needs-based shopper queries.</span></li>
+<li value="5" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Removing duplicate listings across your marketplace or tooling system.</span></li>
+<li value="6" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Running a successful marketplace whose listings aren’t available to your brand agent.</span></li>
+<li value="7" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Looking to launch a brand agent for your site in the first place.</span></li>
+<li value="8" style="--listitem-marker-white-space: pre-wrap;"><span style="white-space: pre-wrap;">Building a shopping referral or price-comparison app that sends shoppers directly to merchants, without operating a marketplace or white-label store.</span></li>
+</ul>
+<p><span style="white-space: pre-wrap;">If any of these sound familiar, we made Web IQ Commerce for you.</span></p>
+<h4><span style="white-space: pre-wrap;">Try Web IQ Commerce for yourself</span></h4>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">Web IQ Commerce is available in </span><a href="https://learn.microsoft.com/en-us/web-iq/reference/commerce" class="l-link"><span style="white-space: pre-wrap;">private preview</span></a><span style="white-space: pre-wrap;"> for a select and growing list of Azure customers for $7 per 1,000 API calls. For those not already eligible, you can request access via a </span><a href="https://aka.ms/webiq-support-form" class="l-link"><span style="white-space: pre-wrap;">Web IQ Support request</span></a><span style="white-space: pre-wrap;"> with your Azure ID and mentioning Web IQ Commerce.</span></p>
+<p class="MsoNormal"><span style="white-space: pre-wrap;">&#8212;-</span></p>
+<p class="MsoNormal"><i><em class="l-italic" style="line-height: 115%; white-space: pre-wrap; font-size: 12px;">Sources:</em></i></p>
+<p class="MsoListParagraphCxSpFirst"><i><b><strong class="l-bold" style="line-height: 115%; font-family: Aptos, sans-serif; white-space: pre-wrap; font-size: 12px;">1.&nbsp;</strong></b></i><i><b><strong class="l-bold" style="line-height: 115%; font-family: Aptos, sans-serif; color: black; background-color: white; font-weight: normal; white-space: pre-wrap; font-size: 12px;">Microsoft Advertising, First-Party Retail Holiday Study, May 2026; 15-minute online survey, n=1,024, U.S. only; respondents must have purchased from a retail subcategory within the previous year</strong></b></i></p>
+<p class="MsoListParagraphCxSpLast"><span class="13jcyjl"><i><b><strong class="l-bold" style="line-height: 115%; white-space: pre-wrap; font-size: 12px;">2.&nbsp;</strong></b></i></span><i><em class="l-italic" style="line-height: 115%; color: rgb(36, 36, 36); background-color: white; white-space: pre-wrap; font-size: 12px;">Vivek Pandya, “AI Traffic Surges Across Industries, Retail Sees Biggest Gains,” </em></i><i><em class="l-italic" style="line-height: 115%; color: rgb(36, 36, 36); background-color: white; font-family: Aptos, sans-serif; white-space: pre-wrap; font-size: 12px;">Adobe</em></i><i><em class="l-italic" style="line-height: 115%; color: rgb(36, 36, 36); background-color: white; white-space: pre-wrap; font-size: 12px;">, January 12, 2026</em></i></p>
+<p></p>
+]]></content>
+    </item>
+    <item>
       <guid isPermaLink="false">urn:bingblogs:post:3589</guid>
       <link>https://blogs.bing.com/webiq/2026/11/web-iq-is-now-broadly-available-build-better-agents-that-keep-up-with-the-world/</link>
       <author>Bing Team</author>
@@ -706,72 +783,6 @@ Distinguished Engineer, Search &amp; AI</p>
 <p>We can&rsquo;t wait for you to experience a more guided and thoughtful way to explore images.</p>
 <p>Stay tuned for even more updates and ways Bing is redefining search. 👀<br />
 &nbsp;</p>
-]]></content>
-    </item>
-    <item>
-      <guid isPermaLink="false">urn:bingblogs:post:3457</guid>
-      <link>https://blogs.bing.com/search/2026/5/Keeping-Trusted-Content-Visible-in-an-AI-Powered-Search-World/</link>
-      <author>Bing Team</author>
-      <category>Search</category>
-      <title>Keeping Trusted Content Visible in an AI-Powered Search World</title>
-      <description>&lt;p&gt;In an AI-powered search world, visibility is responsibility. Bing is rethinking search with safety by design at its core&amp;mdash;combining risk detection, trusted content prioritization, and user controls to ensure that when it matters most, support is more visible than harm.&lt;/p&gt;
-</description>
-      
-      <content><![CDATA[<p>Search is changing. It is no longer just retrieval.</p>
-<p>In an AI-powered environment, search engines don&rsquo;t simply index pages &mdash; more so than ever, they interpret intent, generate summaries, and surface synthesized answers. That shift fundamentally changes the user experience.</p>
-<p>The question is no longer simply what content exists. Even more than in the past, it is what content becomes visible first &mdash; especially when users are navigating vulnerable or high-risk moments.</p>
-<p>Ensuring that trusted information remains prominent is therefore not a secondary feature. It is structural to how modern search operates.</p>
-<p>At Bing this challenge is addressed through advanced safety protections built directly into the search experience, designed to <strong>prioritize trusted information</strong> while <strong>keeping users in control</strong>.</p>
-<p><strong>Advanced safety protections built into AI-powered search</strong><br />
-As AI reshapes how answers are generated and surfaced in search, Bing&#39;s goal continues to be to provide credible and authoritative results, while taking steps to protect users.</p>
-<p>Bing&rsquo;s approach brings together:</p>
-<ol>
-<li>Risk detection at the query level</li>
-<li>Contextual intervention through PSAs</li>
-<li>Elevation of authoritative resources</li>
-<li>User-controlled filtering via SafeSearch</li>
-</ol>
-<p>These AI-powered safety protections work together to reduce harmful content and connect people to trusted information at every stage of the search experience.</p>
-<p><strong>Surfacing resources when users need them most</strong><br />
-Self-harm, domestic abuse, eating disorders, CSAM child safety, medical emergencies. In those moments where someone may be at risk, search should do more than rank results &ndash; a search engine can provide fast support, as well as deterrence messaging in these key moments. For example, for many years now, Bing has surfaced warnings where a user query suggests they may be trying to find child sexual abuse material online.</p>
-<p><img decoding="async" alt="Example of a Public Safety Announcement in the Netherlands" src="https://blogs.bing.com/BingBlogs/media/SearchBlog/2026/PSA_NL_2.png" /><small>Example of a Public Safety Announcement in the Netherlands</small></p>
-<p>Bing surfaces <strong>Public Safety Announcements (PSAs)</strong> &mdash; contextual support boxes that appear at the top of the results page on certain topics when a user&rsquo;s search query may create risks or signal they need help. These interventions:</p>
-<ul>
-<li>Aim to provide clear, authoritative guidance</li>
-<li>Link to verified hotlines and support organizations</li>
-<li>Are localized by country</li>
-<li>Offer reporting pathways, where available and relevant</li>
-</ul>
-<p>The goal is simple but critical:<br />
-When risk is detected, support should be more visible than harm. We aim to work with external partners and organizations to craft messaging appropriate to each scenario and are continuing to evolve our approach, as well as the locations where such PSAs are available. For example, we have recently added new PSAs highlighting where users affected by the release of their intimate imagery without consent can report that harm.</p>
-<p><strong>Giving Users Clear Control</strong><br />
-Safety is not only about intervention. It is also about user agency.</p>
-<p>SafeSearch provides users with direct control over the visibility of explicit content in their Bing results. Three modes are available:</p>
-<ul>
-<li><strong>Strict</strong> &ndash; blocks explicit text, images, and videos</li>
-<li><strong>Moderate</strong> &ndash; filters and blurs explicit visuals</li>
-<li><strong>Off</strong> &ndash; permits content where legally allowed</li>
-</ul>
-<p>
-Bing defaults SafeSearch to Strict when a user is identified as under 18, is using a child‑managed account (through Microsoft Family Safety) or where local law requires heightened protections for minors<em>.</em></p>
-<p>Importantly, filtering is visible. When content is restricted, a banner clarifies why.</p>
-<p>Transparency reinforces trust.</p>
-<p><img decoding="async" alt="SafeSearch Settings in Bing" src="https://blogs.bing.com/BingBlogs/media/SearchBlog/2026/safesearch.png" /><br />
-<img decoding="async" alt="SafeSearch Settings in Bing" src="https://blogs.bing.com/BingBlogs/media/SearchBlog/2026/safesearch2.png" /><br />
-<strong>Trust as Infrastructure</strong><br />
-As AI-powered search continues to evolve, Bing is keeping trust front and center.<br />
-Trust must be engineered into the user experience.</p>
-<p>Public Safety Announcements and SafeSearch are not peripheral features &mdash; they are visible signals of how the system prioritizes support, clarity, and user control.</p>
-<p>As search continues to evolve toward more generative and real-time answers, the responsibility to surface trusted information becomes even more central.</p>
-<p>Keeping trusted content visible is therefore not just a product feature.<br />
-It is foundational to how AI-powered search should function.</p>
-<p>Read more</p>
-<ul>
-<li>SafeSearch: <a href="https://support.microsoft.com/en-gb/topic/turn-bing-safesearch-on-or-off-446ebfb8-becf-f035-9eea-b660e8420458">Turn Bing SafeSearch on or off &#8211; Microsoft Support</a></li>
-<li>Bing Search: <a href="https://support.microsoft.com/en-us/topic/how-bing-delivers-search-results-d18fc815-ac37-4723-bc67-9229ce3eb6a3">How Bing delivers search results &#8211; Microsoft Support</a></li>
-</ul>
-<p>
-Authored by Elena Yndurain, Principal Product Manager, and the Responsible AI Defensive Team, Microsoft AI</p>
 ]]></content>
     </item>
   </channel>
