@@ -65,7 +65,7 @@ DocsOverview
 ###  Get started 
 
   * [ Quickstart ](/api/docs/quickstart)
-  * [ Using GPT-6.2 ](/api/docs/guides/latest-model)
+  * [ Using GPT-6.3 ](/api/docs/guides/latest-model)
   * [ Key concepts ](/api/docs/concepts)
   * [ API credits for ChatGPT subscribers ](/api/docs/guides/chatgpt-api-credits)
 
@@ -80,9 +80,12 @@ DocsOverview
   * [ Streaming ](/api/docs/guides/streaming-responses)
   * [ WebSocket mode ](/api/docs/guides/websocket-mode)
   * [ Mid-turn steering ](/api/docs/guides/steering)
+  * [ Persistent reasoning ](/api/docs/guides/persistent-reasoning)
   * [ Multi-agent ](/api/docs/guides/responses-multi-agent)
   * [ Webhooks ](/api/docs/guides/webhooks)
   * [ File inputs ](/api/docs/guides/file-inputs)
+  * [ Audio understanding ](/api/docs/guides/audio-understanding)
+  * [ Video understanding ](/api/docs/guides/tools-video-understanding)
   * [ Compaction ](/api/docs/guides/compaction)
   * [ Counting tokens ](/api/docs/guides/token-counting)
 
@@ -300,6 +303,7 @@ DocsOverview
 ###  Media 
 
   * [ Image generation ](/api/docs/guides/tools-image-generation)
+  * [ Video understanding ](/api/docs/guides/tools-video-understanding)
 
 
 
@@ -349,6 +353,7 @@ DocsOverview
 
 ###  Audio processing 
 
+  * [ Audio understanding ](/api/docs/guides/audio-understanding)
   * [ File transcription ](/api/docs/guides/speech-to-text)
   * [ Live transcription ](/api/docs/guides/realtime-transcription)
   * [ Live translation ](/api/docs/guides/realtime-translation)
@@ -1139,11 +1144,11 @@ DocsShowcase
 
 ###  Recent 
 
+  * [ Evaluating and tuning GPT-Live conversations with Audio Understanding ](/blog/evaluating-gpt-live-with-audio-understanding)
   * [ Production monitoring with Codex ](/blog/production-monitoring-with-codex)
   * [ Building security review into your SDLC with Codex Security ](/blog/building-security-review-into-your-sdlc-with-codex-security)
   * [ How I stay in the flow with Ultrafast ](/blog/how-i-stay-in-the-flow-with-ultrafast)
   * [ Time awareness and async input for personal agents ](/blog/time-awareness-and-async-input-for-personal-agents)
-  * [ Prompting GPT-Live for languages and regional accents ](/blog/prompting-multilingual-voice-agents)
 
 
 
@@ -1250,7 +1255,7 @@ Ask AI
 ### Get started
 
   * [ Quickstart  ](/api/docs/quickstart)
-  * [ Using GPT-6.2  ](/api/docs/guides/latest-model)
+  * [ Using GPT-6.3  ](/api/docs/guides/latest-model)
   * [ Key concepts  ](/api/docs/concepts)
   * [ API credits for ChatGPT subscribers  ](/api/docs/guides/chatgpt-api-credits)
 
@@ -1265,9 +1270,12 @@ Ask AI
   * [ Streaming  ](/api/docs/guides/streaming-responses)
   * [ WebSocket mode  ](/api/docs/guides/websocket-mode)
   * [ Mid-turn steering  ](/api/docs/guides/steering)
+  * [ Persistent reasoning  ](/api/docs/guides/persistent-reasoning)
   * [ Multi-agent  ](/api/docs/guides/responses-multi-agent)
   * [ Webhooks  ](/api/docs/guides/webhooks)
   * [ File inputs  ](/api/docs/guides/file-inputs)
+  * [ Audio understanding  ](/api/docs/guides/audio-understanding)
+  * [ Video understanding  ](/api/docs/guides/tools-video-understanding)
   * [ Compaction  ](/api/docs/guides/compaction)
   * [ Counting tokens  ](/api/docs/guides/token-counting)
 
