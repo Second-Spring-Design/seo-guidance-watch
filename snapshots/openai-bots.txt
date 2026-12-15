@@ -46,7 +46,7 @@ responses createreasoning_effortrealtimeprompt caching
 
 Primary navigation 
 
-API  ChatGPT  Docs  Use cases  Training  Resources  Resources 
+Home  API  ChatGPT  Docs  Use cases  Training  Resources  Resources 
 
 Search docs
 
@@ -658,8 +658,8 @@ DocsOverview
 ###  Get started 
 
   * [ Quickstart ](/codex/quickstart)
-  * [ Use ChatGPT ](/codex/use-chatgpt)
-  * [ Get started with Work ](/codex/get-started-with-work)
+  * [ Get started with ChatGPT ](/codex/get-started-with-chatgpt)
+  * [ Use ChatGPT for work ](/codex/use-chatgpt-for-work)
   * [ Meet dots ](/codex/dots?nav=overview)
   * [ Import from another agent ](/codex/import)
 
@@ -725,6 +725,7 @@ DocsOverview
 
   * [ Browser ](/codex/browser)
   * [ Computer use ](/codex/computer-use)
+  * [ Skydive ](/codex/features/skydive)
   * [ Voice ](/codex/features/voice)
   * [ Composer Predictions ](/codex/features/composer-predictions)
   * [ Plugins ](/codex/plugins)
@@ -1015,7 +1016,7 @@ DocsOverview
 
 
 
-###  ChatGPT Work 
+###  ChatGPT 
 
   * [ Overview ](/codex/enterprise/chatgpt-work-overview)
   * [ Cloud security ](/codex/enterprise/chatgpt-work-cloud-security)
@@ -1110,6 +1111,30 @@ DocsOverview
 
 
 
+  * [ Home ](/training)
+  * [ Courses ](/training/courses)
+  * [ Walkthroughs ](/training/walkthroughs)
+
+
+
+###  Training by role 
+
+  * [ Business users ](/training/roles/at-work)
+  * [ Builders ](/training/roles/builders)
+  * [ Admins ](/training/roles/admins)
+
+
+
+###  Training by product 
+
+  * [ ChatGPT ](/training/chatgpt)
+  * [ Codex ](/training/codex)
+  * [ Dots ](/training/dots)
+  * [ Sites ](/training/sites)
+  * [ API Platform ](/training/api)
+
+
+
   * [ Home ](/codex/resources)
   * [ Videos ](/codex/videos)
   * [ Showcase  ](https://developers.openai.com/showcase)
@@ -1144,11 +1169,11 @@ DocsShowcase
 
 ###  Recent 
 
+  * [ Building a photorealistic browser game with GPT-6.3 Astra ](/blog/building-afterlight-with-astra)
   * [ Evaluating and tuning GPT-Live conversations with Audio Understanding ](/blog/evaluating-gpt-live-with-audio-understanding)
   * [ Production monitoring with Codex ](/blog/production-monitoring-with-codex)
   * [ Building security review into your SDLC with Codex Security ](/blog/building-security-review-into-your-sdlc-with-codex-security)
   * [ How I stay in the flow with Ultrafast ](/blog/how-i-stay-in-the-flow-with-ultrafast)
-  * [ Time awareness and async input for personal agents ](/blog/time-awareness-and-async-input-for-personal-agents)
 
 
 
