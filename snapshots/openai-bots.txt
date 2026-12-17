@@ -120,12 +120,6 @@ DocsOverview
 
   * [ Migrate from Agent Builder ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
   * [ Migrate from Evals ](/api/docs/guides/evals)
-  * Fine-tuning
-    * [ Optimization cycle ](/api/docs/guides/model-optimization)
-    * [ Supervised fine-tuning ](/api/docs/guides/supervised-fine-tuning)
-    * [ Vision fine-tuning ](/api/docs/guides/vision-fine-tuning)
-    * [ Best practices ](/api/docs/guides/fine-tuning-best-practices)
-    * [ Graders ](/api/docs/guides/graders)
   * Assistants API
     * [ Migration guide ](/api/docs/assistants/migration)
 
@@ -1337,12 +1331,6 @@ Ask AI
 
   * [ Migrate from Agent Builder  ](/api/docs/guides/agent-builder/migrate-from-agent-builder)
   * [ Migrate from Evals  ](/api/docs/guides/evals)
-  * Fine-tuning
-    * [ Optimization cycle  ](/api/docs/guides/model-optimization)
-    * [ Supervised fine-tuning  ](/api/docs/guides/supervised-fine-tuning)
-    * [ Vision fine-tuning  ](/api/docs/guides/vision-fine-tuning)
-    * [ Best practices  ](/api/docs/guides/fine-tuning-best-practices)
-    * [ Graders  ](/api/docs/guides/graders)
   * Assistants API
     * [ Migration guide  ](/api/docs/assistants/migration)
 
