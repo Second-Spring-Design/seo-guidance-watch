@@ -201,6 +201,7 @@ DocsOverview
   * Sessions
     * [ Run and continue sessions ](/api/docs/guides/agents-api/sessions)
     * [ Events and items ](/api/docs/guides/agents-api/sessions/events)
+    * [ Outcomes ](/api/docs/guides/agents-api/sessions/outcomes)
     * [ Memory and history ](/api/docs/guides/agents-api/sessions/memory-and-history)
     * [ Manage sessions ](/api/docs/guides/agents-api/sessions/manage)
     * [ Scheduled automations ](/api/docs/guides/agents-api/sessions/automations)
@@ -496,6 +497,7 @@ DocsOverview
   * [ Add events to your MCP server (optional) ](/plugins/build/mcp-events)
   * [ Extensions ](/plugins/build/extensions)
   * [ Authenticate users ](/plugins/build/auth)
+  * [ Managed authorization ](/plugins/build/managed-authorization)
   * [ Build skills ](/plugins/build/skills)
   * [ Package your plugin ](/plugins/build/plugins)
   * [ Examples ](/plugins/build/examples)
@@ -913,6 +915,8 @@ DocsOverview
     * [ Improving the threat model ](/codex/security/threat-model)
     * [ Notifications ](/codex/security/notifications)
     * [ FAQ ](/codex/security/faq)
+  * Daybreak Red Team
+    * [ Quickstart ](/codex/security/daybreak-red-team)
   * Codex Security plugin
     * [ Quickstart ](/codex/security/plugin)
     * [ Run a security scan ](/codex/security/plugin/scans)
