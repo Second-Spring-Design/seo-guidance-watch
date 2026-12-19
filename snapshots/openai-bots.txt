@@ -198,6 +198,10 @@ DocsOverview
   * [ Quickstart ](/api/docs/guides/agents-api/quickstart)
   * [ Architecture ](/api/docs/guides/agents-api/architecture)
   * [ Configuring Agents ](/api/docs/guides/agents-api/configuration)
+  * Prebuilt agents
+    * [ Code review agent ](/api/docs/guides/agents-api/prebuilt-agents/code-review)
+    * [ CI diagnosis agent ](/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis)
+    * [ Security review agent ](/api/docs/guides/agents-api/prebuilt-agents/security-review)
   * Sessions
     * [ Run and continue sessions ](/api/docs/guides/agents-api/sessions)
     * [ Events and items ](/api/docs/guides/agents-api/sessions/events)
@@ -225,7 +229,7 @@ DocsOverview
   * [ Observability and usage ](/api/docs/guides/agents-api/observability)
   * [ Tracing ](/api/docs/guides/agents-api/tracing)
   * [ Errors and recovery ](/api/docs/guides/agents-api/errors)
-  * [ API reference ](/api/reference/resources/beta/subresources/agents)
+  * [ API reference ](/api/reference/resources/beta/subresources/agents/methods/create)
   * [ Bedrock Managed Agents ](/api/docs/guides/agents-api/bedrock-managed-agents)
 
 
