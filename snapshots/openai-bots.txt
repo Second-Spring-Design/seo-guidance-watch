@@ -384,7 +384,13 @@ DocsOverview
 ###  Evaluation 
 
   * [ Evaluation best practices ](/api/docs/guides/evaluation-best-practices)
-  * [ Promptfoo ](/api/docs/guides/promptfoo-codex)
+  * Promptfoo
+    * [ Get started ](/api/docs/guides/promptfoo-codex)
+    * [ OpenAI-hosted setup ](/api/docs/guides/promptfoo-enterprise)
+    * [ Targets ](/api/docs/guides/promptfoo-targets)
+    * [ Evals ](/api/docs/guides/promptfoo-evals)
+    * [ Red team scans ](/api/docs/guides/promptfoo-red-teaming)
+    * [ Findings and reports ](/api/docs/guides/promptfoo-reports)
 
 
 
@@ -1173,11 +1179,11 @@ DocsShowcase
 
 ###  Recent 
 
+  * [ Web-based agent collaboration with dots ](/blog/webmcp-with-dots)
   * [ Building a photorealistic browser game with GPT-6.3 Astra ](/blog/building-afterlight-with-astra)
   * [ Evaluating and tuning GPT-Live conversations with Audio Understanding ](/blog/evaluating-gpt-live-with-audio-understanding)
   * [ Production monitoring with Codex ](/blog/production-monitoring-with-codex)
   * [ Building security review into your SDLC with Codex Security ](/blog/building-security-review-into-your-sdlc-with-codex-security)
-  * [ How I stay in the flow with Ultrafast ](/blog/how-i-stay-in-the-flow-with-ultrafast)
 
 
 
