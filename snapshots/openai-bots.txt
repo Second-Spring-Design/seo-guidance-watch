@@ -763,6 +763,7 @@ DocsOverview
   * [ Meet dots ](/codex/dots?nav=features)
   * [ Getting started ](/codex/dots/getting-started)
   * [ Messaging ](/codex/dots/channels)
+  * [ Meetings ](/codex/dots/meetings)
   * [ Tasks and memory ](/codex/dots/tasks-and-memory)
   * [ Computers and apps ](/codex/dots/computers-and-apps)
   * [ Controls ](/codex/dots/controls)
